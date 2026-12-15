@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "0.2.31",
-  "novidades": "Tabela de tarifas de pedágio de MG inteira (federais, estaduais e free flow) com estimativa somando o valor, base de pedágios atualizável e verificação de atualização ao iniciar.",
+  "versionCode": 35,
+  "versionName": "0.2.32",
+  "novidades": "Seletor de veículo vira caixa selecionável (dropdown) e atualização ganha botão visível em Sobre e no menu lateral, com estado da versão.",
   "linkApk": "https://github.com/Lu-a-png/Giro-dados/releases/latest/download/Giro.apk"
 }
