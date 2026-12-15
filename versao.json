@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "0.2.32",
-  "novidades": "Seletor de veículo vira caixa selecionável (dropdown) e atualização ganha botão visível em Sobre e no menu lateral, com estado da versão.",
+  "versionCode": 36,
+  "versionName": "0.2.33",
+  "novidades": "Praças de pedágio marcadas no mapa (verde R$, toque mostra nome e tarifa), geocodificação em camadas (Photon digitando, Nominatim em lote, TomTom reserva, cache e pino ajustável) e Configurações em seções.",
   "linkApk": "https://github.com/Lu-a-png/Giro-dados/releases/latest/download/Giro.apk"
 }
