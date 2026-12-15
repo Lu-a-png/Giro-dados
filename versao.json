@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "0.2.33",
-  "novidades": "Praças de pedágio marcadas no mapa (verde R$, toque mostra nome e tarifa), geocodificação em camadas (Photon digitando, Nominatim em lote, TomTom reserva, cache e pino ajustável) e Configurações em seções.",
+  "versionCode": 37,
+  "versionName": "0.2.34",
+  "novidades": "Arrasto de paradas pela alça corrigido, novo Fixar no topo em Detalhes e ações e motores em cards recolhíveis nas Configurações.",
   "linkApk": "https://github.com/Lu-a-png/Giro-dados/releases/latest/download/Giro.apk"
 }
