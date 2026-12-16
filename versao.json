@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "0.2.34",
-  "novidades": "Arrasto de paradas pela alça corrigido, novo Fixar no topo em Detalhes e ações e motores em cards recolhíveis nas Configurações.",
+  "versionCode": 38,
+  "versionName": "0.2.35",
+  "novidades": "Navegação própria com Ferrostar (voz, recálculo e marcar entregue/falhou na tela), fixar como última entrega, aviso de custo da ordem manual, Geoapify como motor opcional, Mapbox só conferência e créditos do Sobre em cartões separados.",
   "linkApk": "https://github.com/Lu-a-png/Giro-dados/releases/latest/download/Giro.apk"
 }
