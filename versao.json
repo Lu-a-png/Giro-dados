@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "0.2.35",
-  "novidades": "Navegação própria com Ferrostar (voz, recálculo e marcar entregue/falhou na tela), fixar como última entrega, aviso de custo da ordem manual, Geoapify como motor opcional, Mapbox só conferência e créditos do Sobre em cartões separados.",
+  "versionCode": 39,
+  "versionName": "0.2.36",
+  "novidades": "Backup automático diário criptografado na pasta que você escolher (mantém as últimas 7 cópias, avisa na tela inicial se falhar) e backup com conferência de integridade na restauração. Etapa 0 da sincronização dos motoristas.",
   "linkApk": "https://github.com/Lu-a-png/Giro-dados/releases/latest/download/Giro.apk"
 }
