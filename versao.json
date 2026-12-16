@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "0.2.36",
-  "novidades": "Backup automático diário criptografado na pasta que você escolher (mantém as últimas 7 cópias, avisa na tela inicial se falhar) e backup com conferência de integridade na restauração. Etapa 0 da sincronização dos motoristas.",
+  "versionCode": 40,
+  "versionName": "0.2.37",
+  "novidades": "Nota corrigida: logo oficial de volta no cabeçalho e assinaturas sem sobrepor o rodapé em nota cheia (tarifas alteradas, pedágio e chapa).",
   "linkApk": "https://github.com/Lu-a-png/Giro-dados/releases/latest/download/Giro.apk"
 }
