@@ -1,6 +1,1 @@
-{
-  "versionCode": 41,
-  "versionName": "0.2.38",
-  "novidades": "Parada manual inteligente: buscar por CEP e CNPJ preenchendo endereço/nome, clientes salvos aparecem primeiro ao digitar (busca tolerante a erro e abreviação) e candidatos do Photon ganham selo de confiança alta/média/baixa com aviso para conferir o pino.",
-  "linkApk": "https://github.com/Lu-a-png/Giro-dados/releases/latest/download/Giro.apk"
-}
+{"linkApk":"https://github.com/Lu-a-png/Giro-dados/releases/latest/download/Giro.apk","novidades":"• Card de atualização compacto na tela inicial\n• Novidades organizadas neste popup ao tocar em Atualizar agora\n• Fechar o popup não dispensa a versão","versionCode":42,"versionName":"0.2.39"}
