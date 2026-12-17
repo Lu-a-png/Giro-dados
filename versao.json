@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "0.2.37",
-  "novidades": "Nota corrigida: logo oficial de volta no cabeçalho e assinaturas sem sobrepor o rodapé em nota cheia (tarifas alteradas, pedágio e chapa).",
+  "versionCode": 41,
+  "versionName": "0.2.38",
+  "novidades": "Parada manual inteligente: buscar por CEP e CNPJ preenchendo endereço/nome, clientes salvos aparecem primeiro ao digitar (busca tolerante a erro e abreviação) e candidatos do Photon ganham selo de confiança alta/média/baixa com aviso para conferir o pino.",
   "linkApk": "https://github.com/Lu-a-png/Giro-dados/releases/latest/download/Giro.apk"
 }
